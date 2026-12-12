@@ -1,5 +1,5 @@
 """
-Bauson — Python library for sync and async Bale bots
+Python library for sync and async Bale bots
 
 |||||  |||||| ||  ||  ||||| |||||| ||  ||
 ||  || ||  || ||  || ||     ||  || ||| ||
@@ -21,4 +21,4 @@ from .filters import filters
 
 __all__ = ["BotClient", "filters"]
 
-__version__ = '1.10.1'
+__version__ = '1.11.0'

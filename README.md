@@ -1,5 +1,7 @@
 # **Bauson**
 
+![SAUMS_LOGO](https://github.com/user-attachments/assets/a6544afd-436c-484f-83ac-cf4d612b9adc)(https://ble.ir/bauson)
+
 [**Bauson**](https://ble.ir/bauson) — An asynchronous Python library for building bots on the Bale messenger.
 
 ---

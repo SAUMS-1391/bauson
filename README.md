@@ -52,11 +52,3 @@ bot.run()
 ```bash
 pip install bauson
 ```
-
----
-
-## ⚠️ Copyright
-
-**Bauson is proprietary software. All Rights Reserved.**
-
-Unauthorized copying, reproduction, modification, redistribution, or commercial use of any part of this project is strictly prohibited without prior written permission from the copyright holder.

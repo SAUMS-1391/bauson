@@ -60,5 +60,3 @@ pip install bauson
 **Bauson is proprietary software. All Rights Reserved.**
 
 Unauthorized copying, reproduction, modification, redistribution, or commercial use of any part of this project is strictly prohibited without prior written permission from the copyright holder.
-
-See [LICENSE](https://github.com/SAUMS-1391/bauson/blob/main/LICENCE) for details.

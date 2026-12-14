@@ -46,7 +46,7 @@ nav:
   - Models: models.md
   - Errors: errors.py
   - Keyboards: keyboards.md
-  - Additional Notes: additional notes.md
+  - Additional Notes: additional_notes.md
 
 docs_dir: ..
 

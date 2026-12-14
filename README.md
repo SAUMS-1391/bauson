@@ -6,6 +6,25 @@
 
 ---
 
+## ✅ Bauson Future
+
+- 🚀 **Extraordinary Speed** → The highest possible speed for processing
+
+- 🔥 **Comprehensiveness** → It supports all of Bale's methods, plus a bunch of other awesome features.
+
+- ⚡ **Best style** → Everything from the simplest type of coding to the most complex is supported.
+
+- 💥 **Total number of methods:**
+    - **Bot** → Approximately 100 methods
+    - **Filters** → Approximately 40 methods
+    - **Models** → Approximately 50 methods
+    - **Keyboards** → Approximately 10 methods
+    - **errors** → Approximately 20 methods
+
+    **⭐ And finally, a total of about 220 methods**
+
+---
+
 ## 🪞 Availability on Payagit
 
 This project is also available on **Payagit**:

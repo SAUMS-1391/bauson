@@ -8,6 +8,8 @@
 
 > **Bauson is the simplest, fastest-to-start, and most comprehensive Python library for building Bale bots.**
 
+📖 **[Full Documentation](https://bauson.readthedocs.io/)**
+
 ---
 
 ## ⚡ The Three Pillars

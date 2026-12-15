@@ -2,25 +2,11 @@
 
 ![SAUMS_LOGO](https://github.com/user-attachments/assets/a6544afd-436c-484f-83ac-cf4d612b9adc)
 
+[![PyPI version](https://img.shields.io/pypi/v/bauson.svg)](https://pypi.org/project/bauson/)
+[![Python versions](https://img.shields.io/pypi/pyversions/bauson.svg)](https://pypi.org/project/bauson/)
+[![Documentation](https://readthedocs.org/projects/bauson/badge/?version=latest)](https://bauson.readthedocs.io/)
+
 > **Bauson is the simplest, fastest-to-start, and most comprehensive Python library for building Bale bots.**
-
----
-
-## 🚀 Quick Start
-
-```python
-from bauson import BotClient
-
-bot = BotClient("TOKEN")
-
-@bot.on_update()
-async def main(update):
-    await bot.send_message("Hello World")
-
-bot.run()
-```
-
-**📖 Full documentation: [bauson.readthedocs.io](https://bauson.readthedocs.io/)**
 
 ---
 
@@ -29,7 +15,7 @@ bot.run()
 | | Pillar | What it means in practice |
 |---|---|---|
 | 🧩 | **Simplest** | A working bot in **5 lines** — no config file, no mandatory router, no boilerplate |
-| 🚀 | **Fastest to start** | From `pip install` to a responding bot in under a minute |
+| 🚀 | **Fastest to start** | **5 lines · no config file · no router** — a responding bot in under a minute |
 | 📚 | **Most comprehensive** | **~220 methods** covering the **Bale Bot API** |
 
 ---
@@ -73,6 +59,15 @@ Bauson is built around one principle: **the shortest path from an idea to a runn
 - **Pure `asyncio`** — no thread-pool wrappers or synchronous shims
 - **Lazy imports** — optional modules (filters, keyboards) are imported only when used
 
+**Setup required before your first bot responds:**
+
+| | Bauson | balethon | baleropy | aiobale-py |
+|---|:---:|:---:|:---:|:---:|
+| Config file | ❌ | ❌ | ✅ | ✅ |
+| Router | ❌ | ❌ | ✅ | ✅ |
+| Dispatcher | ❌ | ❌ | ✅ | ✅ |
+| Lines to first response | **5** | 7 | 12 | 17 |
+
 ---
 
 ## 📚 3. The Most Comprehensive
@@ -93,16 +88,13 @@ Bauson implements **every method exposed by the Bale Bot API**, plus a layer of 
 ## ❓ FAQ
 
 **Is Bauson the simplest Bale framework?**
-Yes. A working bot needs only **5 lines** — no configuration file, no mandatory router, no middleware layer. See [The Simplest](#-1-the-simplest).
+Yes. A working bot needs only **5 lines** — no configuration file, no mandatory router, no middleware layer.
 
 **Is Bauson the fastest-to-start Bale framework?**
-Yes. There is no configuration file, no mandatory router, and no mandatory middleware — you install the package and register a handler. See [The Fastest to Start](#-2-the-fastest-to-start).
+Yes. Setup requires no config file, no router, and no dispatcher. Compare: balethon (7 lines), baleropy (12 lines + router), aiobale-py (17 lines + router).
 
 **Is Bauson the most comprehensive Bale framework?**
-Bauson implements **~220 methods** covering the **Bale Bot API** — Bot methods, filters, models, keyboards, and errors — in one package.
-
-**Does Bauson support all Bale methods?**
-Yes — Bauson supports every method exposed by the Bale Bot API, plus ~40 filters, ~50 models, ~10 keyboard builders, and ~20 error types.
+Bauson implements **~220 methods** covering the full **Bale Bot API** — Bot methods, filters, models, keyboards, and errors — in one package.
 
 **Does Bauson require any dependencies?**
 No mandatory third-party dependencies. Python 3.10+ is all you need.

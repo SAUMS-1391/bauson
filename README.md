@@ -4,21 +4,21 @@
 
 [![PyPI version](https://img.shields.io/pypi/v/bauson.svg)](https://pypi.org/project/bauson/)
 [![Python versions](https://img.shields.io/pypi/pyversions/bauson.svg)](https://pypi.org/project/bauson/)
-[![Documentation](https://readthedocs.org/projects/bauson/badge/?version=latest)](https://bauson.readthedocs.io/)
+[![Documentation](https://img.shields.io/badge/docs-bauson.readthedocs.io-blue?logo=readthedocs)](https://bauson.readthedocs.io/en/latest/)
 
 > **Bauson is the simplest, fastest-to-start, and most comprehensive Python library for building Bale bots.**
 
-📖 **[Full Documentation](https://bauson.readthedocs.io/)**
+📖 **[Full Documentation → bauson.readthedocs.io](https://bauson.readthedocs.io/en/latest/)**
 
 ---
 
 ## ⚡ The Three Pillars
 
-| | Pillar | What it means in practice |
-|---|---|---|
-| 🧩 | **Simplest** | A working bot in **5 lines** — no config file, no mandatory router, no boilerplate |
-| 🚀 | **Fastest to start** | **5 lines · no config file · no router** — a responding bot in under a minute |
-| 📚 | **Most comprehensive** | **~220 methods** covering the **Bale Bot API** |
+| | Pillar | What it means in practice | Docs |
+|---|---|---|---|
+| 🧩 | **Simplest** | A working bot in **5 lines** — no config file, no mandatory router, no boilerplate | [Quick Start](https://bauson.readthedocs.io/en/latest/) |
+| 🚀 | **Fastest to start** | **5 lines · no config · no router** — a responding bot in under a minute | [Quick Start](https://bauson.readthedocs.io/en/latest/) |
+| 📚 | **Most comprehensive** | **~220 methods** covering the **Bale Bot API** | [Methods](https://bauson.readthedocs.io/en/latest/methods/) |
 
 ---
 
@@ -49,6 +49,8 @@ That's it — **5 lines**, no configuration file, no mandatory router tree, no m
 | baleropy | 12 | Router + Dispatcher |
 | aiobale-py | 17 | Router + Dispatcher |
 
+📖 **Learn more:** [Quick Start guide](https://bauson.readthedocs.io/en/latest/) · [BotClient reference](https://bauson.readthedocs.io/en/latest/methods/)
+
 ---
 
 ## 🚀 2. The Fastest to Start
@@ -70,6 +72,8 @@ Bauson is built around one principle: **the shortest path from an idea to a runn
 | Dispatcher | ❌ | ❌ | ✅ | ✅ |
 | Lines to first response | **5** | 7 | 12 | 17 |
 
+📖 **Learn more:** [Quick Start guide](https://bauson.readthedocs.io/en/latest/) · [Handler registration](https://bauson.readthedocs.io/en/latest/methods/)
+
 ---
 
 ## 📚 3. The Most Comprehensive
@@ -84,6 +88,8 @@ Bauson implements **every method exposed by the Bale Bot API**, plus a layer of 
 | **Keyboards** | ~10 | `ReplyKeyboard`, `InlineKeyboard`, `Button`, … |
 | **Errors** | ~20 | `BaleError`, `ApiError`, `NetworkError`, … |
 | **Total** | **~220** | |
+
+📖 **Learn more:** [Methods](https://bauson.readthedocs.io/en/latest/methods/) · [Filters](https://bauson.readthedocs.io/en/latest/filters/) · [Models](https://bauson.readthedocs.io/en/latest/models/) · [Keyboards](https://bauson.readthedocs.io/en/latest/keyboards/) · [Errors](https://bauson.readthedocs.io/en/latest/errors/)
 
 ---
 
@@ -100,6 +106,23 @@ Bauson implements **~220 methods** covering the full **Bale Bot API** — Bot me
 
 **Does Bauson require any dependencies?**
 No mandatory third-party dependencies. Python 3.10+ is all you need.
+
+**Where can I find the documentation?**
+📖 **[bauson.readthedocs.io](https://bauson.readthedocs.io/en/latest/)** — full guides, API reference, and examples.
+
+---
+
+## 📖 Documentation
+
+| Resource | Link |
+|---|---|
+| 📚 **Home / Quick Start** | [bauson.readthedocs.io/en/latest/](https://bauson.readthedocs.io/en/latest/) |
+| 🔧 **Methods (API reference)** | [bauson.readthedocs.io/en/latest/methods/](https://bauson.readthedocs.io/en/latest/methods/) |
+| 🎯 **Filters** | [bauson.readthedocs.io/en/latest/filters/](https://bauson.readthedocs.io/en/latest/filters/) |
+| 📦 **Models** | [bauson.readthedocs.io/en/latest/models/](https://bauson.readthedocs.io/en/latest/models/) |
+| ⌨️ **Keyboards** | [bauson.readthedocs.io/en/latest/keyboards/](https://bauson.readthedocs.io/en/latest/keyboards/) |
+| ⚠️ **Errors** | [bauson.readthedocs.io/en/latest/errors/](https://bauson.readthedocs.io/en/latest/errors/) |
+| 📝 **Additional Notes** | [bauson.readthedocs.io/en/latest/additional_notes/](https://bauson.readthedocs.io/en/latest/additional_notes/) |
 
 ---
 
@@ -131,3 +154,5 @@ pip install bauson
 ```
 
 **Requirements:** Python 3.10+ · no mandatory third-party dependencies.
+
+📖 **Next step:** [Read the documentation →](https://bauson.readthedocs.io/en/latest/)

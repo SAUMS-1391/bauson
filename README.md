@@ -51,7 +51,7 @@ bot.run()
 
 ---
 
-## 📚 [Documentions](https://bauson.readthedocs.io/)
+## 📚 [Documents](https://bauson.readthedocs.io/)
 
 ---
 

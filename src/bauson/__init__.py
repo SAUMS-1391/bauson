@@ -1,5 +1,5 @@
 """
-Python library for sync and async Bale bots
+Async-first Python framework for Bale messenger bots — 220+ API methods, built-in rate limiting, per-user queues, FSM/state management, composable filters, and sync support.
 
 |||||  |||||| ||  ||  ||||| |||||| ||  ||
 ||  || ||  || ||  || ||     ||  || ||| ||

@@ -1,5 +1,5 @@
 site_name: Bauson
-site_description: Bauson is a Python library for building bots on the Bale messenger.
+site_description: Async-first Python framework for Bale messenger bots — 220+ API methods, built-in rate limiting, per-user queues, FSM/state management, composable filters, and sync support.
 site_url: https://bauson.readthedocs.io/
 
 repo_name: SAUMS-1391/bauson

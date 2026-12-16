@@ -54,11 +54,16 @@ Bauson is not a thin wrapper around the Bale Bot API. It's a framework built aro
 
 ### 🎯 Who is Bauson for?
 
-- **Solo developers and small teams** building a Bale bot without framework ceremony.
-- **Production bots** that need rate limiting, state, and error safety out of the box.
-- **Sync codebases** that want to add a Bale bot without rewriting everything in async.
+### 🎯 Who is Bauson for?
 
-We don't claim to be the "fastest" or "most feature-rich" framework. We claim to be a framework that **does what it says** — and says exactly what it does.
+Bauson is built for **serious projects** — from a solo developer's first bot to production systems serving large audiences:
+
+- **Production and high-traffic bots** — per-user queues, rate limiting, and automatic retries keep your bot responsive under load, even when one user floods it.
+- **Large-scale and global projects** — async-first architecture, ~220 API methods, and a compact footprint make Bauson a solid foundation for ambitious, long-running bots.
+- **Sync and async codebases** — both programming models are natively supported, so you never have to rewrite your existing code to adopt Bauson.
+- **Teams that value clarity** — no mandatory router, no config file, no hidden magic; every line of your bot does exactly what it says.
+
+Fast, compact, and comprehensive — not as slogans, but as engineered properties: async-first execution, per-user queues, ~220 methods, and zero mandatory dependencies. **Bauson does what it says — and says exactly what it does.**
 
 ---
 

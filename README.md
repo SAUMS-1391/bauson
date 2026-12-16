@@ -54,8 +54,6 @@ Bauson is not a thin wrapper around the Bale Bot API. It's a framework built aro
 
 ### 🎯 Who is Bauson for?
 
-### 🎯 Who is Bauson for?
-
 Bauson is built for **serious projects** — from a solo developer's first bot to production systems serving large audiences:
 
 - **Production and high-traffic bots** — per-user queues, rate limiting, and automatic retries keep your bot responsive under load, even when one user floods it.

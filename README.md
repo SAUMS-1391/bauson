@@ -6,7 +6,7 @@
 [![Python versions](https://img.shields.io/pypi/pyversions/bauson.svg)](https://pypi.org/project/bauson/)
 [![Documentation](https://img.shields.io/badge/docs-bauson.readthedocs.io-blue?logo=readthedocs)](https://bauson.readthedocs.io/en/latest/)
 
-> **Bauson is the simplest, fastest-to-start, and most comprehensive Python library for building Bale bots.**
+> **Async-first Python framework for Bale messenger bots — 220+ API methods, built-in rate limiting, per-user queues, FSM/state management, composable filters, and sync support.**
 
 ---
 

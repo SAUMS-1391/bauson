@@ -54,15 +54,15 @@ async def main(update):
 bot.run()
 ```
 
-That's it — **5 lines**, no configuration file, no mandatory router tree, no middleware layer.
+That's it — **6 lines**, no configuration file, no mandatory router tree, no middleware layer.
 
-> ✨ **Also supports synchronous mode** — the same 5 lines, without `async`/`await`.
+> ✨ **Also supports synchronous mode** — the same 6 lines, without `async`/`await`.
 
 **How many lines do you need before your first bot responds?**
 
 | Framework | Lines to hello-world | Mandatory setup |
 |---|---:|---|
-| **Bauson** | **5** | None |
+| **Bauson** | **6** | None |
 | balethon | 7 | None |
 | baleropy | 12 | Router + Dispatcher |
 | aiobale-py | 17 | Router + Dispatcher |
@@ -86,7 +86,7 @@ Bauson is built around one principle: **the shortest path from an idea to a runn
 | Config file | ❌ | ❌ | ✅ | ✅ |
 | Router | ❌ | ❌ | ✅ | ✅ |
 | Dispatcher | ❌ | ❌ | ✅ | ✅ |
-| Lines to first response | **5** | 7 | 12 | 17 |
+| Lines to first response | **6** | 7 | 12 | 17 |
 
 ---
 
@@ -108,7 +108,7 @@ Bauson implements **every method exposed by the Bale Bot API**, plus a layer of 
 ## ❓ FAQ
 
 **Is Bauson the simplest Bale framework?**
-Yes. A working bot needs only **5 lines** — no configuration file, no mandatory router, no middleware layer.
+Yes. A working bot needs only **6 lines** — no configuration file, no mandatory router, no middleware layer.
 
 **Is Bauson the fastest-to-start Bale framework?**
 Yes. Setup requires no config file, no router, and no dispatcher. Compare: balethon (7 lines), baleropy (12 lines + router), aiobale-py (17 lines + router).

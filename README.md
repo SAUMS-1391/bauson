@@ -1,6 +1,8 @@
 # **Bauson**
 
-![SAUMS_LOGO](https://github.com/user-attachments/assets/a6544afd-436c-484f-83ac-cf4d612b9adc)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a6544afd-436c-484f-83ac-cf4d612b9adc" width="200" alt="bauson_logo">
+</p>
 
 [![PyPI version](https://img.shields.io/pypi/v/bauson.svg)](https://pypi.org/project/bauson/)
 [![Python versions](https://img.shields.io/pypi/pyversions/bauson.svg)](https://pypi.org/project/bauson/)
@@ -17,6 +19,46 @@
 | 🧩 | **Simplest** | A working bot in **5 lines** — no config file, no mandatory router, no boilerplate |
 | 🚀 | **Fastest to start** | **5 lines · no config · no router** — a responding bot in under a minute |
 | 📚 | **Most comprehensive** | **~220 methods** covering the **Bale Bot API** |
+
+---
+
+## 💡 Why Bauson?
+
+Bauson is not a thin wrapper around the Bale Bot API. It's a framework built around the problems real bots hit in production — rate limits, flooding users, multi-step conversations, and errors that leak tokens.
+
+### ⚙️ Engineered for production
+
+| Feature | What it solves |
+|---|---|
+| **Per-user update queues** | A flood of messages from one user never blocks responses to other users. Each user gets an isolated queue with backpressure control. |
+| **Token-bucket rate limiter** | Respects Bale's API limits by default (20 requests / 20s). On `429 Too Many Requests`, it retries automatically with exponential backoff, honouring `retry_after`. |
+| **StateManager with TTL** | Multi-step flows (forms, wizards, onboarding) without external storage. States expire automatically (default: 300s). |
+| **Awaitable `bot.input()`** | Wait for the next message from a specific user — conversational flows become a single `await`. |
+| **Composable filters** | Combine filters with `&`, `\|`, `~`: `filters.text("hello") & filters.private()`. Readable routing without boilerplate. |
+
+### 🛡️ Engineered for reliability
+
+| Feature | What it solves |
+|---|---|
+| **Sync + async handlers** | Both models natively supported. Register a sync function if your codebase is sync — no adapter, no `asyncio.run` wrapper. |
+| **SSRF-safe downloads** | `download()` validates that URLs resolve to public IPs, protecting your bot from server-side request forgery. |
+| **Token redaction in errors** | `redact_secrets()` strips the bot token from tracebacks and logs — no leaked tokens in production. |
+| **Automatic network retries** | Connection errors and timeouts retry up to 4 times with exponential backoff. |
+| **Forward-compatible models** | Unknown fields in API responses are preserved, not dropped — your bot keeps working when Bale adds new fields. |
+
+### 📊 Honest numbers
+
+- **~220 methods** total — ~100 Bot · ~40 Filters · ~50 Models · ~10 Keyboards · ~20 Errors.
+- **6 lines** to first response.
+- **No mandatory third-party dependencies** — Python 3.10+ is all you need.
+
+### 🎯 Who is Bauson for?
+
+- **Solo developers and small teams** building a Bale bot without framework ceremony.
+- **Production bots** that need rate limiting, state, and error safety out of the box.
+- **Sync codebases** that want to add a Bale bot without rewriting everything in async.
+
+We don't claim to be the "fastest" or "most feature-rich" framework. We claim to be a framework that **does what it says** — and says exactly what it does.
 
 ---
 

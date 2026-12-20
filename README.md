@@ -16,8 +16,8 @@
 
 | | Pillar | What it means in practice |
 |---|---|---|
-| 🧩 | **Simplest** | A working bot in **5 lines** — no config file, no mandatory router, no boilerplate |
-| 🚀 | **Fastest to start** | **5 lines · no config · no router** — a responding bot in under a minute |
+| 🧩 | **Simplest** | A working bot in **6 lines** — no config file, no mandatory router, no boilerplate |
+| 🚀 | **Fastest to start** | **6 lines · no config · no router** — a responding bot in under a minute |
 | 📚 | **Most comprehensive** | **~220 methods** covering the **Bale Bot API** |
 
 ---

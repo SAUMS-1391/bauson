@@ -11,7 +11,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/SAUMS-1391/bauson/blob/main/LICENSE)
 [![Documentation](https://img.shields.io/badge/docs-bauson.readthedocs.io-blue?logo=readthedocs)](https://bauson.readthedocs.io/en/latest/)
 
-> **Async-first Python bot framework for Bale, Rubika, and Soroush — +630 methods across three messengers, one identical `BotClient` API. Switch messengers by changing a single import. Built-in rate limiting, per-user queues, FSM/state management, composable filters, and native sync support.**
+> **Async-first Python bot framework for Bale, Rubika, and Soroush — +630 methods across three messengers, one identical `BotClient` API. Switch messengers by changing a single import. Built-in rate limiting, per-user queues, FSM/state management, and composable filters.**
 
 ---
 
@@ -55,7 +55,6 @@ Everything else — handlers, filters, `input()`, keyboards, models, errors — 
 
 | Feature | What it solves |
 |---|---|
-| **Sync + async handlers** | Both models natively supported. Register a sync function if your codebase is sync — no adapter, no `asyncio.run` wrapper. |
 | **SSRF-safe downloads** | `download()` validates that URLs resolve to public IPs, protecting your bot from server-side request forgery. |
 | **Token redaction in errors** | `redact_secrets()` strips the bot token from tracebacks and logs — no leaked tokens in production. |
 | **Automatic network retries** | Connection errors and timeouts retry up to 4 times with exponential backoff. |
@@ -75,7 +74,6 @@ Bauson is built for **serious projects** — from a solo developer's first bot t
 - **Multi-messenger deployments** — write once, run on **Bale, Rubika, and Soroush** with **one identical API** and a single import to switch.
 - **Production and high-traffic bots** — per-user queues, rate limiting, and automatic retries keep your bot responsive under load, even when one user floods it.
 - **Large-scale and global projects** — async-first architecture, **+630 methods**, and a compact footprint make Bauson a solid foundation for ambitious, long-running bots.
-- **Sync and async codebases** — both programming models are natively supported, so you never have to rewrite your existing code to adopt Bauson.
 - **Teams that value clarity** — no mandatory router, no config file, no hidden magic; every line of your bot does exactly what it says.
 
 Fast, compact, and comprehensive — not as slogans, but as engineered properties: async-first execution, per-user queues, **+630 methods across Bale, Rubika, and Soroush**, and zero mandatory dependencies. **Bauson does what it says — and says exactly what it does.**
@@ -145,8 +143,6 @@ bot.run()
 
 The **only** difference between the three bots above is **one import line**. Everything else — the `BotClient`, the handler decorator, `send_message`, `run()` — is **identical** across **Bale, Rubika, and Soroush**. That's it — **6 lines · no config · no router**.
 
-> ✨ **Also supports synchronous mode** — the same 6 lines, without `async`/`await`.
-
 **How many lines do you need before your first bot responds?**
 
 | Framework | Lines to hello-world | Mandatory setup |
@@ -165,7 +161,6 @@ Bauson is built around one principle: **the shortest path from an idea to a runn
 - **No configuration file** — no `config.yml`, no `.env` requirement, no mandatory setup step
 - **No mandatory router** — register handlers directly on the bot
 - **No mandatory middleware** — nothing runs on every update unless *you* add it
-- **Sync & async** — both programming models supported natively; no adapter layer
 - **One import to switch messenger** — `from bauson.{platform} import BotClient`
 - **Lazy imports** — optional modules (filters, keyboards) are imported only when used
 
@@ -218,9 +213,6 @@ from bauson.soroush import BotClient   # Soroush
 
 **Does Bauson require any dependencies?**
 No mandatory third-party dependencies. Python 3.10+ is all you need.
-
-**Does Bauson support synchronous programming?**
-Yes. Bauson supports both **synchronous and asynchronous** programming models — see the [documentation](https://bauson.readthedocs.io/en/latest/) for sync examples.
 
 **What license is Bauson released under?**
 **MIT** — see the [Licence](#-licence) section below.

@@ -1,5 +1,5 @@
 site_name: Bauson
-site_description: Async-first Python framework for Bale messenger bots — 220+ API methods, built-in rate limiting, per-user queues, FSM/state management, composable filters, and sync support.
+site_description: Bauson is a highly professional async Python bot-building package for Bale, Rubika, and Soroush. It is the simplest package possible, very fast, and the most comprehensive, up-to-date package, fully aligned with the latest official docs.
 site_url: https://bauson.readthedocs.io/
 
 repo_name: SAUMS-1391/bauson
@@ -41,12 +41,51 @@ markdown_extensions:
 
 nav:
   - Home: index.md
-  - Methods: methods.md
-  - Filters: filters.md
-  - Models: models.md
-  - Errors: errors.py
-  - Keyboards: keyboards.md
-  - Additional Notes: additional_notes.md
+
+  - Reference:
+      - Introducing: reference/index.md
+      - Methods: reference/methods.md
+      - Filters: reference/filters.md
+      - Models: reference/models.md
+      - Errors: reference/errors.md
+      - Keyboards: reference/keyboards.md
+
+  - Tutorials:
+      - Introducing: tutorials/index.md
+      - Why Bauson: tutorials/01-why-bauson.md
+      - Installation and Imports: tutorials/02-installation-and-import.md
+      - Your First Bot: tutorials/03-your-first-bot.md
+      - Handling Updates: tutorials/04-handling-updates.md
+      - Filters: tutorials/05-filters.md
+      - Sending Messages: tutorials/06-sending-messages.md
+      - Sending Media: tutorials/07-sending-media.md
+      - Keyboards: tutorials/08-keyboards.md
+      - Getting Input: tutorials/09-getting-input.md
+      - Multi-step Flows: tutorials/10-multi-step-flows.md
+      - Rate Limiting: tutorials/11-rate-limiting.md
+      - Running Your Bot: tutorials/12-running-your-bot.md
+      - Switching Platforms: tutorials/13-switching-platforms.md
+      - Building a Mini Bot: tutorials/14-building-a-mini-bot.md
+
+  - Additional Notes:
+      - Introducing: additional-notes/index.md
+      - API Matrix: additional-notes/api-matrix.md
+      - How Bauson Works: additional-notes/how-it-works.md
+      - BotClient: additional-notes/bot-client.md
+      - Handlers: additional-notes/handlers.md
+      - Filters: additional-notes/filters.md
+      - Models: additional-notes/models.md
+      - Keyboards: additional-notes/keyboards.md
+      - Methods: additional-notes/methods.md
+      - Errors: additional-notes/errors.md
+      - Input: additional-notes/input.md
+      - State Management: additional-notes/state-management.md
+      - Downloads and File Handling: additional-notes/downloads.md
+      - Rate Limiting: additional-notes/rate-limiting.md
+
+  - FAQ: faq.md
+  - Changelog: changelog.md
+  - License: license.md
 
 docs_dir: ..
 

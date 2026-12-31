@@ -18,12 +18,14 @@ theme:
 
   palette:
     - scheme: dracula
+      accent: cyan
       primary: black
       toggle:
         icon: material/weather-sunny
         name: Light mode
 
     - scheme: default
+      accent: cyan
       primary: black
       toggle:
         icon: material/weather-night

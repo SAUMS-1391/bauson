@@ -5,14 +5,14 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "bauson"
 version = '1.13.0'
-description = "Async-first Python framework for Bale messenger bots — 220+ API methods, built-in rate limiting, per-user queues, FSM/state management, composable filters, and sync support."
+description = "Bauson is a highly professional async Python bot-building package for Bale, Rubika, and Soroush. It is the simplest package possible, very fast, and the most comprehensive, up-to-date package, fully aligned with the latest official docs."
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
 authors = [
     { name = "SAUMS", email = "BausonSupport@gmail.com" },
 ]
-keywords = ["bale", "bale-messenger", "bot", "bot-api", "async", "asyncio"]
+keywords = ["bale", "soroush", "bot", "bot-api", "async", "rubika"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Framework :: AsyncIO",

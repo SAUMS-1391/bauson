@@ -22,7 +22,6 @@ theme:
         icon: material/weather-sunny
         name: Light mode
 
-    # حالت روشن
     - scheme: default
       toggle:
         icon: material/weather-night

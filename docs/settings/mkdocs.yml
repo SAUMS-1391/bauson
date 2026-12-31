@@ -1,6 +1,6 @@
 site_name: Bauson
 site_description: Bauson is a highly professional async Python bot-building package for Bale, Rubika, and Soroush. It is the simplest package possible, very fast, and the most comprehensive, up-to-date package, fully aligned with the latest official docs.
-site_url: https://bauson.readthedocs.io/
+site_url: https://ble.ir/bauson
 
 repo_name: SAUMS-1391/bauson
 repo_url: https://github.com/SAUMS-1391/bauson
@@ -17,16 +17,16 @@ theme:
     - content.code.annotate
 
   palette:
-    - scheme: dracula
-      accent: cyan
+    - scheme: slate
       primary: black
+      accent: cyan
       toggle:
         icon: material/weather-sunny
         name: Light mode
 
     - scheme: default
-      accent: cyan
       primary: black
+      accent: cyan
       toggle:
         icon: material/weather-night
         name: Dark mode

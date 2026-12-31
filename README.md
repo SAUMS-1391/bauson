@@ -83,18 +83,23 @@ Fast, compact, and comprehensive — not as slogans, but as engineered propertie
 ## 📖 Documentation
 
 > **📚 Full documentation: [bauson.readthedocs.io/en/latest/](https://bauson.readthedocs.io/en/latest/)**
-> 
+>
 > Complete guides, API reference, and examples for **Bale, Rubika, and Soroush** — everything you need to build a Bauson bot.
 
 | Resource | Link |
 |---|---|
 | 📚 **Home / Quick Start** | [bauson.readthedocs.io/en/latest/](https://bauson.readthedocs.io/en/latest/) |
-| 🔧 **Methods (API reference)** | [bauson.readthedocs.io/en/latest/methods/](https://bauson.readthedocs.io/en/latest/methods/) |
-| 🎯 **Filters** | [bauson.readthedocs.io/en/latest/filters/](https://bauson.readthedocs.io/en/latest/filters/) |
-| 📦 **Models** | [bauson.readthedocs.io/en/latest/models/](https://bauson.readthedocs.io/en/latest/models/) |
-| ⌨️ **Keyboards** | [bauson.readthedocs.io/en/latest/keyboards/](https://bauson.readthedocs.io/en/latest/keyboards/) |
-| ⚠️ **Errors** | [bauson.readthedocs.io/en/latest/errors/](https://bauson.readthedocs.io/en/latest/errors/) |
-| 📝 **Additional Notes** | [bauson.readthedocs.io/en/latest/additional_notes/](https://bauson.readthedocs.io/en/latest/additional_notes/) |
+| 🧭 **Reference** | [bauson.readthedocs.io/en/latest/reference/](https://bauson.readthedocs.io/en/latest/reference/) |
+| 🛠️ **Methods** | [bauson.readthedocs.io/en/latest/reference/methods/](https://bauson.readthedocs.io/en/latest/reference/methods/) |
+| 🎯 **Filters** | [bauson.readthedocs.io/en/latest/reference/filters/](https://bauson.readthedocs.io/en/latest/reference/filters/) |
+| 📦 **Models** | [bauson.readthedocs.io/en/latest/reference/models/](https://bauson.readthedocs.io/en/latest/reference/models/) |
+| ⌨️ **Keyboards** | [bauson.readthedocs.io/en/latest/reference/keyboards/](https://bauson.readthedocs.io/en/latest/reference/keyboards/) |
+| ⚠️ **Errors** | [bauson.readthedocs.io/en/latest/reference/errors/](https://bauson.readthedocs.io/en/latest/reference/errors/) |
+| 🎓 **Tutorials** | [bauson.readthedocs.io/en/latest/tutorials/](https://bauson.readthedocs.io/en/latest/tutorials/) |
+| 📝 **Additional Notes** | [bauson.readthedocs.io/en/latest/additional-notes/](https://bauson.readthedocs.io/en/latest/additional-notes/) |
+| ❓ **FAQ** | [bauson.readthedocs.io/en/latest/faq/](https://bauson.readthedocs.io/en/latest/faq/) |
+| 📜 **Changelog** | [bauson.readthedocs.io/en/latest/changelog/](https://bauson.readthedocs.io/en/latest/changelog/) |
+| ⚖️ **License** | [bauson.readthedocs.io/en/latest/license/](https://bauson.readthedocs.io/en/latest/license/) |
 
 ---
 
@@ -215,7 +220,7 @@ from bauson.soroush import BotClient   # Soroush
 No mandatory third-party dependencies. Python 3.10+ is all you need.
 
 **What license is Bauson released under?**
-**MIT** — see the [Licence](#-licence) section below.
+**MIT** — see the [License](https://bauson.readthedocs.io/en/latest/license/) page.
 
 **When should I use a single-messenger framework instead of Bauson?**
 Bauson is the simplest, fastest-to-start, and most comprehensive option for most bots. For very large team projects that need a mandatory router/middleware architecture and heavy built-in abstractions, **baleropy** may be preferable. If you're not sure, start with Bauson — you can always migrate later.

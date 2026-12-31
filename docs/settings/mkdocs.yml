@@ -18,11 +18,13 @@ theme:
 
   palette:
     - scheme: dracula
+      primary: black
       toggle:
         icon: material/weather-sunny
         name: Light mode
 
     - scheme: default
+      primary: black
       toggle:
         icon: material/weather-night
         name: Dark mode

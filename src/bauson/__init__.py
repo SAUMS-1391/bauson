@@ -1,5 +1,5 @@
 """
-Async-first Python framework for Bale messenger bots — 220+ API methods, built-in rate limiting, per-user queues, FSM/state management, composable filters, and sync support.
+Bauson is a highly professional async Python bot-building package for Bale, Rubika, and Soroush. It is the simplest package possible, very fast, and the most comprehensive, up-to-date package, fully aligned with the latest official docs.
 
 |||||  |||||| ||  ||  ||||| |||||| ||  ||
 ||  || ||  || ||  || ||     ||  || ||| ||

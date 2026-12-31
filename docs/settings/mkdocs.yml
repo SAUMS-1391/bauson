@@ -17,16 +17,13 @@ theme:
     - content.code.annotate
 
   palette:
-    - scheme: slate
-      primary: black
-      accent: cyan
+    - scheme: dracula
       toggle:
         icon: material/weather-sunny
         name: Light mode
 
+    # حالت روشن
     - scheme: default
-      primary: black
-      accent: cyan
       toggle:
         icon: material/weather-night
         name: Dark mode

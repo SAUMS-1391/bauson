@@ -16,4 +16,4 @@ Pypi: https://pypi.org/project/bauson
 Payagit: https://payagit.pn-src.ir/saums-1391/bauson
 """
 
-__version__ = "1.13.6"
+__version__ = "2.0.0"

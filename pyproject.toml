@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "bauson"
-version = '1.13.0'
+version = '2.0.0'
 description = "Bauson is a highly professional async Python bot-building package for Bale, Rubika, and Soroush. It is the simplest package possible, very fast, and the most comprehensive, up-to-date package, fully aligned with the latest official docs."
 readme = "README.md"
 requires-python = ">=3.9"
